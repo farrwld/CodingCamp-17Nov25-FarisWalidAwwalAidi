@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        #outputMessage {
+            word-break: break-word;
+        }
+
+        #home-content,
+        #about-me,
+        #portfolio-section,
+        #contact-form {
+            scroll-margin-top: 100px;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    <script src="js/script.js"></script>
+
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <nav class="max-w-7xl mx-auto flex justify-between items-center py-4 pl-6 pr-6">
+            <div class="logo">
+                <span class="text-3xl font-extrabold tracking-tight">
+                    <span class="text-orange-500">Faris</span>
+                    <span class="text-navy-400">.</span>
+                </span>
+            </div>
+            <div class="nav-links flex space-x-4">
+                <a href="#home-content" class="text-navy-700 hover:text-blue-600 px-3 py-2 nav-link"
+                    data-target="home-content">Home</a>
+                <a href="#about-me" class="text-navy-700 hover:text-blue-600 px-3 py-2 nav-link"
+                    data-target="about-me">About</a>
+                <a href="#portfolio-section" class="text-navy-700 hover:text-blue-600 px-3 py-2 nav-link"
+                    data-target="projects-section">Projects</a>
+                <a href="#contact-form" id="message-us-link"
+                    class="text-navy-700 hover:text-blue-600 px-3 py-2 nav-link" data-target="contact-form">Message
+                    Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <div id="home-content" class="bg-white min-h-screen py-20">
+            <section id="home-section" class="max-w-7xl mx-auto px-6 flex items-center justify-between w-full">
+                <div id="banner" class="text-left w-full lg:w-1/2 pt-16 pb-16">
+
+                    <h1 id="welcome-message" class="text-5xl font-extrabold mb-4 text-gray-900 leading-tight">
+                        Hi Faris, Welcome To Our Website
+                    </h1>
+
+                    <p class="text-2xl font-semibold text-darkgrey-600 mb-4">
+                        Building High-Performance Digital Solutions for Measurable Business Results.
+                    </p>
+                    <p class="text-lg font-medium text-gray-700 max-w-lg mb-8">
+                        As a results-focused Full-Stack Developer, I transform technical challenges into assets that
+                        drive growth.
+                    </p>
+
+                    <div class="flex space-x-4 mt-8">
+
+                        <a href="https://www.instagram.com/farrwld?igsh=ZmE3bjJuMjhqb2Vj" target="_blank"
+                            class="w-12 h-12 rounded-full border-2 border-gray-300 hover:border-orange-600 transition duration-300 flex items-center justify-center shadow-md">
+                            <img src="img/instagram.svg" alt="Instagram Icon" class="w-6 h-6 object-contain" />
+                        </a>
+
+                        <a href="https://github.com/farrwld" target="_blank"
+                            class="w-12 h-12 rounded-full border-2 border-gray-300 hover:border-gray-900 transition duration-300 flex items-center justify-center shadow-md">
+                            <img src="img/github.svg" alt="GitHub Icon" class="w-6 h-6 object-contain" />
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/faris-walid-awwal-aidi-49876633b/" target="_blank"
+                            class="w-12 h-12 rounded-full border-2 border-gray-300 hover:border-blue-700 transition duration-300 flex items-center justify-center shadow-md">
+                            <img src="img/linkedin.svg" alt="LinkedIn Icon" class="w-6 h-6 object-contain" />
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="hidden lg:flex lg:w-1/2 justify-center py-16">
+                    <div
+                        class="w-96 h-96 rounded-full bg-transparent border-4 border-gray-300 flex items-center justify-center overflow-hidden shadow-2xl">
+                        <img src="img/myPhoto.jpg" alt="Faris Walid Awwal Aidi Profile Picture"
+                            class="w-full h-full object-cover" />
+                    </div>
+                </div>
+
+            </section>
+        </div>
+
+        <div class="container mx-auto p-4">
+
+            <section id="about-me" class="bg-gray-100 py-12 mt-4">
+                <h1 class="text-4xl font-bold text-center mb-10 text-gray-800">About Me</h1>
+
+                <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+
+                    <div class="flex flex-col gap-6">
+
+                        <div
+                            class="bg-white p-3 rounded-xl shadow-xl border border-gray-100 flex items-center justify-center h-60 overflow-hidden">
+                            <img src="img/beasiswaUnggulan.jpg" alt="Beasiswa Unggulan 2024 Awardee Photo"
+                                class="w-full h-full object-cover rounded-lg" />
+                        </div>
+
+                        <div class="p-4 pt-0">
+                            <h2 class="text-3xl font-bold mb-6 text-gray-800 text-center">Skills</h2>
+
+                            <div class="flex flex-wrap gap-x-4 gap-y-3 justify-between">
+
+                                <span
+                                    class="bg-indigo-600 text-white text-sm px-4 py-2 rounded-full shadow-md">HTML</span>
+                                <span
+                                    class="bg-orange-500 text-white text-sm px-4 py-2 rounded-full shadow-md">CSS</span>
+                                <span
+                                    class="bg-white text-gray-800 border border-gray-300 text-sm px-4 py-2 rounded-full shadow-md">JavaScript</span>
+
+                                <span class="bg-indigo-600 text-white text-sm px-4 py-2 rounded-full shadow-md">Tailwind
+                                    CSS</span>
+                                <span
+                                    class="bg-orange-500 text-white text-sm px-4 py-2 rounded-full shadow-md">Golang</span>
+                                <span
+                                    class="bg-white text-gray-800 border border-gray-300 text-sm px-4 py-2 rounded-full shadow-md">Visual
+                                    Studio Code</span>
+
+                                <span class="bg-indigo-600 text-white text-sm px-4 py-2 rounded-full shadow-md">Git /
+                                    GitHub</span>
+                                <span
+                                    class="bg-orange-500 text-white text-sm px-4 py-2 rounded-full shadow-md">Information
+                                    Security</span>
+                                <span
+                                    class="bg-white text-gray-800 border border-gray-300 text-sm px-4 py-2 rounded-full shadow-md">Internet
+                                    Safety</span>
+
+                                <span class="bg-indigo-600 text-white text-sm px-4 py-2 rounded-full shadow-md">Public
+                                    Speaking</span>
+                                <span class="bg-orange-500 text-white text-sm px-4 py-2 rounded-full shadow-md">Project
+                                    Management</span>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-xl shadow-xl border border-gray-100 flex flex-col justify-between">
+                        <div>
+                            <h2 class="text-2xl font-bold mb-4 text-gray-800 text-center">My Introduction</h2>
+
+                            <p class="text-gray-600 mb-4 leading-relaxed text-justify">
+                                I am an Informatics studen at Telkom University Purwokerto, specializing in
+                                building modern and efficientdigital solution using core technologies like HTML,
+                                CSS, JavaScript, and Golang. Backed by strong analytical and problem-solving skills, I
+                                ensure clean code implementation for user-centric web applications.
+                            </p>
+
+                            <p class="text-gray-600 mb-6 leading-relaxed text-justify">
+                                I am also a proudAwardee of the 2024 Beasiswa Unggula (Unggulan Scholarship) by
+                                the Indonesian Ministry of Education, Culture, Research, and Technology, demonstrating
+                                my commitment to excellence and high potential in the technology sector. I am eager to
+                                contribute my technical expertise to developing robust applications.
+                            </p>
+                        </div>
+
+                        <button
+                            class="bg-indigo-600 text-white px-5 py-2 rounded-lg shadow-md hover:bg-indigo-700 transition flex items-center mx-auto mt-auto">
+                            Download CV
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                </div>
+            </section>
+
+            <section id="portfolio-section" class="bg-gray-100 py-16 mt-10">
+                <h1 class="text-4xl font-bold text-center mb-6 text-gray-800">Projects</h1>
+                <p class="text-center text-gray-700 mb-12 max-w-2xl mx-auto">
+                    Below is a list of projects showcasing my expertise and experience.
+                </p>
+
+                <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <div
+                        class="bg-white p-6 rounded-xl shadow-xl border border-gray-200 transform hover:translate-y-[-4px] transition duration-300">
+                        <div class="mb-4 w-full flex justify-center">
+                            <img src="img/Articles.png" alt="Icon Publikasi Ilmiah"
+                                class="w-16 h-16 rounded-full object-cover p-1">
+                        </div>
+
+                        <h3 class="text-xl font-bold mb-2 text-gray-800 text-center">Pancasila As A Guide To Overcome
+                            Bullying In The Healthcare Sector</h3>
+
+                        <p class="text-gray-600 text-center text-sm mb-3">
+                            Published in the Civic Engagement And Social Education Journal (jurnalakasha.com).
+                        </p>
+
+                        <div class="flex flex-wrap gap-2 justify-center mt-4">
+                            <span class="bg-indigo-100 text-indigo-700 text-xs px-3 py-1 rounded-full">Academic
+                                Writing</span>
+                            <span class="bg-indigo-100 text-indigo-700 text-xs px-3 py-1 rounded-full">Critical
+                                Analysis</span>
+                            <span class="bg-indigo-100 text-indigo-700 text-xs px-3 py-1 rounded-full">Research
+                                Design</span>
+                            <span class="bg-indigo-100 text-indigo-700 text-xs px-3 py-1 rounded-full">Literature
+                                Review</span>
+                        </div>
+
+                        <a href="https://journalakasha.com/cesej/article/view/175" target="_blank"
+                            class="block mt-4 text-orange-600 hover:text-orange-800 font-semibold text-center text-sm">
+                            View Publication &rarr;
+                        </a>
+                    </div>
+
+                </div>
+            </section>
+
+            <section id="contact-form" class="bg-gray-100 py-16 mt-10">
+                <h2 class="text-4xl font-bold text-center mb-10 text-gray-800">Message Us</h2>
+
+                <div class="message-container flex flex-col lg:flex-row gap-8 max-w-5xl mx-auto px-4">
+
+                    <div class="flex-1 flex flex-col gap-6">
+
+                        <form id="messageForm" class="p-8 border border-gray-300 rounded-xl bg-white shadow-lg">
+
+                            <div class="mb-4 flex items-center">
+                                <label for="inputName" class="w-32 text-gray-700 font-semibold">Nama</label>
+                                <input type="text" id="inputName" required placeholder="Nama Anda..."
+                                    class="flex-1 p-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150" />
+                            </div>
+
+                            <div class="mb-4 flex items-center">
+                                <label for="inputDOB" class="w-32 text-gray-700 font-semibold">Tanggal Lahir</label>
+                                <input type="date" id="inputDOB" required
+                                    class="flex-1 p-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150" />
+                            </div>
+
+                            <div class="mb-4 flex items-center">
+                                <label class="w-32 text-gray-700 font-semibold">Jenis Kelamin</label>
+                                <div class="flex items-center space-x-4 flex-1">
+                                    <input type="radio" id="laki" name="gender" value="Laki-Laki" required
+                                        class="form-radio text-blue-600" />
+                                    <label for="laki" class="text-gray-700">Laki-Laki</label>
+
+                                    <input type="radio" id="perempuan" name="gender" value="Perempuan"
+                                        class="form-radio text-pink-600" />
+                                    <label for="perempuan" class="text-gray-700">Perempuan</label>
+                                </div>
+                            </div>
+
+                            <div class="mb-6 flex">
+                                <label for="inputMessage" class="w-32 text-gray-700 font-semibold mt-2">Pesan</label>
+                                <div class="relative flex-1">
+                                    <textarea id="inputMessage" rows="4" required
+                                        placeholder="Tulis pesan Anda di sini..."
+                                        class="w-full p-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150"></textarea>
+                                    <span id="charCount"
+                                        class="absolute bottom-2 right-2 text-xs text-gray-500 bg-white px-1 rounded-sm">
+                                        0 / 200
+                                    </span>
+                                </div>
+                            </div>
+
+                            <button type="submit"
+                                class="w-full bg-blue-600 text-white font-semibold py-3 rounded-lg hover:bg-blue-700 transition duration-150 shadow-md">Submit</button>
+                        </form>
+
+                        <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-300">
+                            <h3 class="text-xl font-bold mb-3 text-gray-900 border-b pb-2">Direct Contact</h3>
+
+                            <div class="space-y-3 pt-3">
+                                <a href="https://wa.me/6282130998590" target="_blank"
+                                    class="flex items-center text-gray-700 hover:text-orange-600 transition">
+                                    <img src="img/whatsapp.svg" alt="WhatsApp Icon"
+                                        class="w-6 h-6 mr-3 object-contain" />
+                                    <span class="font-medium"> +62 821-3099-8590</span>
+                                </a>
+
+                                <a href="mailto:walidfarr30@gmail.com"
+                                    class="flex items-center text-gray-700 hover:text-blue-800 transition">
+                                    <img src="img/email.svg" alt="Email Icon" class="w-6 h-6 mr-3 object-contain" />
+                                    <span class="font-medium"> walidfarr30@gmail.com</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="dataListContainer"
+                        class="form-output flex-1 p-8 border border-gray-300 rounded-xl shadow-lg bg-white">
+
+                        <p class="text-base text-gray-700 mb-4">Current time : <span id="currentTime"
+                                class="font-medium text-gray-900">Loading...</span></p>
+                        <hr class="my-4 border-gray-300" />
+
+                        <div id="displayData" class="text-gray-800 space-y-2">
+                            <p><strong>Nama</strong> : <span id="outputName"></span></p>
+                            <p><strong>Tanggal Lahir</strong> : <span id="outputDOB"></span></p>
+                            <p><strong>Jenis Kelamin</strong> : <span id="outputGender"></span></p>
+
+                            <p class="mb-2"><strong>Pesan</strong> :</p>
+
+                            <div id="outputMessage" class="text-gray-600 pl-4 py-2 border-l-2 border-gray-300">
+                            </div>
+                        </div>
+
+                        <p class="mt-4 text-sm text-gray-500 italic">Data yang Anda masukkan akan muncul di sini.</p>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="text-center p-4 bg-gray-800 text-white mt-8">
+        <p class="text-sm">Copyright © Faris Walid Awwal Aidi - All rights reserved</p>
+    </footer>
+</body>
+
+</html>
